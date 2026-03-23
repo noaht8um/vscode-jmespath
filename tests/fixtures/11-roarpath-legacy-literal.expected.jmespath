@@ -1,0 +1,1 @@
+sysinfo[].slice_string(name, `"1,3"`)

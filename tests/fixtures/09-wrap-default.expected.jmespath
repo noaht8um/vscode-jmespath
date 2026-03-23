@@ -1,0 +1,5 @@
+my_func(
+  foo.bar.baz.qux.quux.corge.grault,
+  another.path.with.many.segments,
+  third.path.with.even.more.segments
+)
